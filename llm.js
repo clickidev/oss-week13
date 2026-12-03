@@ -21,6 +21,7 @@ export async function ask(question) {
       model: process.env.LLM_MODEL,
       messages: [{ role: "system", content: SYSTEM },
                   { role: "user", content: question }],
+      reasoning_effort: "low"
     }),
   });
 
